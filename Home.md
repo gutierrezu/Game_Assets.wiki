@@ -17,29 +17,35 @@ as the game is sci-fi the chest will have to look futuristic and have a metalic 
 ## Requirements
 
 - Body
-    - handle
-    - screen the size of a computer mouse
-    - metalic texture
-    - lid with a window
-    - plastic textured base with four legs
+    - Handle
+    - Screen the size of a computer mouse
+    - Metalic texture
+    - Lid with a window
+    - Plastic textured base with four legs
 - Lid
     - Handle to move and open the lid
-    - window to see what the container contains.
+    - Window to see what the container contains.
     - Screen to trigger the opening animation
     - Realistic opening animation
-    - realistic plasic texture with a metalic handle.
-- base
-    - four legs little in size for stability
-    - a realistic plastic texture will bubber ends for stability for realsism 
-    - is part of the bottom of the container
+    - Realistic plasic texture with a metalic handle.
+    - Number buttons under the screen 
+- Base
+    - Four legs little in size for stability
+    - A realistic plastic texture with bubber ends for stability for realsism 
+    - Is part of the bottom of the container
 
 
 ## Implications
 
 ### Aesthetics
 >Aesthetics is...and is important in my project because…
+asthetics is the theme or style of a game. for example marvel cosmic invesion. its asthetic is the same as games of the 90s 
+the games is a 16-bit pixel art style and in the "beat em up" genre with a style of the time where such games were popular
 
->I will address this by...
+asthetics is important in my project
+because it decides what particular style all game related assest should look and sound like 
+>I will address this by making sure all assets fit in with one another in the same science fiction style i decided for my game.
+and not model an object to look like its from star trek when it is meant to look like its of star wars for example
 
 ### Functionality
 >Functionality is...and is important in my project because…
