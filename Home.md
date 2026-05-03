@@ -21,15 +21,17 @@ as the game is sci-fi the chest will have to look futuristic and have a metalic 
     - screen the size of a computer mouse
     - metalic texture
     - lid with a window
-    - 
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - plastic textured base with four legs
+- Lid
+    - Handle to move and open the lid
+    - window to see what the container contains.
+    - Screen to trigger the opening animation
+    - Realistic opening animation
+    - realistic plasic texture with a metalic handle.
+- base
+    - four legs little in size for stability
+    - a realistic plastic texture will bubber ends for stability for realsism 
+    - is part of the bottom of the container
 
 
 ## Implications
