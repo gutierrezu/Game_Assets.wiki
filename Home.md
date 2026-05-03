@@ -49,9 +49,10 @@ and not model an object to look like its from star trek when it is meant to look
 
 ### Functionality
 >Functionality is...and is important in my project because…
-
->I will address this by...
-
+Functionality is the objects capability to do its function for examplw does the opening animation of the container work properly, 
+can it hold and contain a scenondary object and not co thrrough the container. the functionality of a door is tha it opens properly, blocks entrance when it is closed and allows pasage when opened
+I will address this by animating the open animation as clean and realistic as i can
+once i get to the part of coding that sets the barrier times ill synchronise them to the opening animation
 ### Usability
 >Usability is...and is important in my project because…
 
